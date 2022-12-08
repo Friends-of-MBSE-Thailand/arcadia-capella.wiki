@@ -1,0 +1,1 @@
+[Development of Simple Capella AddOn being familiarized in the Thai MBSE community.](Development of Simple Capella AddOn being familiarized in the Thai MBSE community.)
